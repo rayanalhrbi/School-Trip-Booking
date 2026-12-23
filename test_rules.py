@@ -3,18 +3,14 @@ import pytest
 from rules import booking_status, can_book
 
 
-# TC1: last available seat can be booked
 LIMIT_CASES = [
-    (44, 3, "booked"),
-    # TC2: booking closes less than 3 days before the trip
-    (10, 2, "closed"),
+    (44, 3, "booked"),       # TC1: last seat
+    (45, 3, "waiting_list"), # TC2: full bus
 ]
 
-# TC3: no consent just before 48 hours is still held
 SPECIAL_CASES = [
-    (False, 47, "held"),
-    # TC4: no consent after 48 hours is cancelled
-    (False, 49, "cancelled"),
+    (False, 47, "held"),      # TC3: before 48 hours
+    (False, 48, "cancelled"), # TC4: exactly 48 hours
 ]
 
 
