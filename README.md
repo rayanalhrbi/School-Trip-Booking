@@ -1,21 +1,21 @@
 # School Trip Seat Booking
 
-This project helps students book a seat on a school trip and join a waiting list when the bus is full.
+A simple program that checks school trip bookings, bus seats and parent consent.
 
 ## About
-A simple booking system for students and school staff.
+The program lets students check if they can book a seat, join the waiting list, or if booking is closed.
 
 ## How to use it
-1. Enter the number of booked seats.
-2. Enter how many days are left before the trip.
-3. Check if the booking is confirmed, added to the waiting list, or closed.
+1. Open the Python files.
+2. Enter the number of booked seats and days before the trip.
+3. Check the booking result.
 
 ## How to add a change
-1. Create a new branch.
-2. Make the change and commit it.
+1. Create your own branch.
+2. Make a small change and save it with a commit.
 3. Open a pull request and ask another person to review it.
 
 ## Team
-- Rayan Alhrbi — Student / individual project
+- Rayan Alhrbi — Student (individual project)
 
-This project was prepared as an individual project with teacher permission.
+The teacher approved completing this project individually.
