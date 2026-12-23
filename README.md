@@ -1,21 +1,17 @@
 # School Trip Seat Booking
 
-This project helps students book a seat on a school trip and join a waiting list when the bus is full.
-
 ## About
-A simple booking system for students and school staff.
+This project helps students check if they can book a seat on a school trip, join the waiting list, or if booking is closed.
 
 ## How to use it
-1. Enter the number of booked seats.
-2. Enter how many days are left before the trip.
-3. Check if the booking is confirmed, added to the waiting list, or closed.
+1. Enter the number of booked seats and days before the trip.
+2. Check if the bus has a free seat or is full.
+3. Check the booking status and parent consent time.
 
 ## How to add a change
-1. Create a new branch.
-2. Make the change and commit it.
-3. Open a pull request and ask another person to review it.
+1. Create a new branch for the change.
+2. Make the change and commit it with a clear message.
+3. Open a pull request and ask for a review before merging.
 
 ## Team
-- Rayan Alhrbi — Student / individual project
-
-This project was prepared as an individual project with teacher permission.
+Rayan Alhrbi completed this project individually with teacher permission and covered the Product Owner, Software Developer, QA Tester, and QA Engineer tasks.
